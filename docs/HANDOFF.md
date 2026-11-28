@@ -210,7 +210,9 @@ Add each later stage's run command here once that stage exists.
      (`build_deck.py`, then `notes_deck.py`, which must re-run after every rebuild; `talk_track.py` writes the Doc).
    - `deck/deck.pdf` exported from the Slides deck on 2026-11-26 (its master's off-slide colour-palette group was
      deleted first: it leaked hidden text into every PDF page). `deck/deck.md` is the older text deck and differs.
-   - Open, the user's call: whether to align or drop `deck/deck.md` (FE Bar deadline November 30); the remaining audit gaps (`docs/RUBRIC_AUDIT.md` section 3, cheapest first: G10, G11, G19, G5);
+   - Decided 2026-11-28: `deck/deck.md` is left as is (not aligned, not dropped); the deck submitted is `deck/deck.pdf`
+     only.
+   - Open, the user's call (FE Bar deadline November 30): the remaining audit gaps (`docs/RUBRIC_AUDIT.md` section 3, cheapest first: G10, G11, G19, G5);
      the AI roleplay (prepare from the talk-track Doc; restart the app and warm the endpoint first).
    - P1 items only if the user asks (BUILD_PROMPT §7), cheapest first.
    Regenerate the index whenever an evidence file changes: `uv run python scripts/evidence_index.py &&

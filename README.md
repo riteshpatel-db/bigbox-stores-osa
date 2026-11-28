@@ -32,6 +32,9 @@ carry their own KPI logic.
 
 This build improves one decision, every day: **what to reorder, for which store and SKU, today**,
 measured by lost sales avoided and overstock and waste reduced.
+It maps to the FY27 Retail Industry Data Intelligence Outcome Map: Collaborative Supply Chain → Smarter
+Demand and Inventory Decisions, use cases Demand & Order forecasting, Inventory Optimization and Out of
+Stocks optimization.
 
 ## Architecture
 
@@ -222,7 +225,7 @@ rates, and the live drip. The run in [00](evidence/00_raw_data.md) produced 100 
 | `tests/` | Generator determinism and conservation, policy and backtest, value and cost models, Genie scorer |
 | `results/` | Raw Genie scoring runs and the app smoke test |
 | `evidence/` | `INDEX.md`, one text file per stage copied from real runs, and `metrics/value_model.csv` |
-| `deck/` | `deck.md` for the COO and the Director of Operations |
+| `deck/` | `deck.pdf`, the business deck for the COO and the Director of Operations |
 | `docs/` | `HANDOFF.md` (status, ids, traps), `PROVENANCE.md` (resources, preflight) |
 
 ## Stage details

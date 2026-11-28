@@ -14,6 +14,11 @@
 G24 for the README). The deck gaps G1, G2, G6 and G23 are addressed in a separate Google Slides deck, which is not in
 this repository; `deck/deck.md` is unchanged. Every other gap stands as written.
 
+**Update 2026-11-28.** The submitted deck is `deck/deck.pdf` only; `deck/deck.md` is left as is by decision. The README
+now names the FY27 outcome map (the second half of G2) and points at `deck.pdf`. G25 is addressed: `evidence/INDEX.md`
+opens with a generated headline-proof table. G25 and O4 overstated the risk: SKNAV-707 reserves about 40 KB of the 90 KB
+budget for evidence *first*, then fills the rest. That is a guaranteed share, not a cap.
+
 ## Method
 
 1. **Literal greps over all history.** All of them ran on the fresh clone, over every commit's patches, commit
